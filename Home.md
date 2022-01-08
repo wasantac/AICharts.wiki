@@ -33,5 +33,19 @@ AICharts is using this external modules:
                 </ul>
             </td>
         </tr>
+        <tr>
+            <td>xNB Clasification</td>
+            <td>
+                <ul>
+                    <li><a href="https://numpy.org/">numpy</a></li>
+                    <li><a href="https://www.nltk.org/">nltk</a></li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>xNB Classes</td>
+            <td>None
+            </td>
+        </tr>
     </tbody>
 </table>

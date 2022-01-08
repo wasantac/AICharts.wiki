@@ -11,4 +11,17 @@ AICharts is using this external modules:
             <td>External Modules</td>
         </tr>
     </thead>
+    <tbody>
+        <tr>
+            <td>AICharts Report</td>
+            <td>
+                <ul>
+                    <li>[pandas](https://pandas.pydata.org/)</li>
+                    <li>[matplotlib](https://matplotlib.org/)</li>
+                    <li>[networkx](https://networkx.org/)</li>
+                    <li>[squarify](https://github.com/laserson/squarify)</li>
+                </ul>
+            </td>
+        </tr>
+    </tbody>
 </table>

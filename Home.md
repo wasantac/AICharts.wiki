@@ -3,7 +3,6 @@ AICharts is a package containing modules whereby you can build intuitionistic fu
 
 # Requirements
 AICharts is using this external modules:
-
 <table>
     <thead>
         <tr>
@@ -16,10 +15,10 @@ AICharts is using this external modules:
             <td>AICharts Report</td>
             <td>
                 <ul>
-                    <li>[pandas](https://pandas.pydata.org/)</li>
-                    <li>[matplotlib](https://matplotlib.org/)</li>
-                    <li>[networkx](https://networkx.org/)</li>
-                    <li>[squarify](https://github.com/laserson/squarify)</li>
+                    <li><a href="https://pandas.pydata.org/">pandas</a></li>
+                    <li><a href="https://matplotlib.org/">matplotlib</a></li>
+                    <li><a href="https://networkx.org/">networkx</a></li>
+                    <li><a href="https://github.com/laserson/squarify">squarify</a></li>
                 </ul>
             </td>
         </tr>

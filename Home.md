@@ -55,4 +55,4 @@ In the current version of AICHarts, it is derived of the reuters dataset
 * https://kdd.ics.uci.edu/databases/reuters21578/reuters21578.html
 
 ## Further Reading
-* Getting Started
+* [Getting Started](https://github.com/wasantac/AICharts/wiki/Getting-Started)

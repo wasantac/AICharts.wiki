@@ -6,8 +6,8 @@ AICharts is using this external modules:
 <table>
     <thead>
         <tr>
-            <td>AICharts Modules</td>
-            <td>External Modules</td>
+            <th>AICharts Modules</th>
+            <th>External Modules</th>
         </tr>
     </thead>
     <tbody>
@@ -19,6 +19,17 @@ AICharts is using this external modules:
                     <li><a href="https://matplotlib.org/">matplotlib</a></li>
                     <li><a href="https://networkx.org/">networkx</a></li>
                     <li><a href="https://github.com/laserson/squarify">squarify</a></li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                AICharts dataset
+            </td>
+            <td>
+                <ul>
+                    <li><a href="https://www.nltk.org/">nltk</a></li>
+                    <li><a href="https://pypi.org/project/beautifulsoup4/">Beautiful Soup 4</a></li>
                 </ul>
             </td>
         </tr>

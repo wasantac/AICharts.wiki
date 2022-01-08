@@ -2,7 +2,7 @@
 AICharts is a package containing modules whereby you can build intuitionistic fuzzy sets (IFSs) from real world data. It is focused on text categorization and data visualization. 
 
 # Requirements
-AICharts is using this external modules:
+AICharts is using these external modules:
 <table>
     <thead>
         <tr>

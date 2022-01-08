@@ -53,3 +53,6 @@ AICharts is using these external modules:
 ## Dataset
 In the current version of AICHarts, it is derived of the reuters dataset
 * https://kdd.ics.uci.edu/databases/reuters21578/reuters21578.html
+
+## Further Reading
+* Getting Started

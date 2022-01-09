@@ -24,7 +24,6 @@ You can find examples in the [examples](https://github.com/wasantac/AICharts/tre
 If you wish you could use your own formatting but it has follow these rules:
 1. For the text you first need it to have it tokenized with any natural language processor.
 2. Then you need to give each of the paragraphs this format:
-***
 ```
 .I 1
 .W
@@ -41,3 +40,4 @@ category2 1
 category1 2
 ...
 ```
+4. Then you can use the functions of ```python pre_procesing_train()``` for the text and ```python pre_procesing_cat()``` for the categories.

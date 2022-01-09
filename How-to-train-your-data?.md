@@ -1,1 +1,2 @@
 ## Data Training
+It is very important to have the data formated as in the [data formatting](https://github.com/wasantac/AICharts/wiki/Getting-Started#data-formatting) section in [getting started](https://github.com/wasantac/AICharts/wiki/Getting-Started)

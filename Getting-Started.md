@@ -10,4 +10,8 @@ git clone https://github.com/wasantac/AICharts.git
 3. Use the python code runner or run it yourself in the command line.
 
 ### Running an experiment
-To run an experiment first you need to train your data with some of the functions in the the [xNB_Clasification.py](https://github.com/wasantac/AICharts/blob/main/chartslib/xNB_Clasification.py) file. You can find examples in the [examples](https://github.com/wasantac/AICharts/tree/main/examples) folder of this repository. 
+To run an experiment first you need to train your data with some of the functions in the the [xNB_Clasification.py](https://github.com/wasantac/AICharts/blob/main/chartslib/xNB_Clasification.py) file. After that you can visualize your information with one of the three type of charts:
+* Word Graph
+* Influence Map
+* Treemap
+You can find examples in the [examples](https://github.com/wasantac/AICharts/tree/main/examples) folder of this repository. 

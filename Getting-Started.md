@@ -18,8 +18,6 @@ To run an experiment first you need to prepare your data set by using the [AICha
 * Influence Map
 * Treemap
 
-You can find examples in the [examples](https://github.com/wasantac/AICharts/tree/main/examples) folder of this repository. 
-
 ## Data Formatting
 If you wish you could use your own formatting but it has follow these rules:
 1. For the text you first need it to have it tokenized with any natural language processor.
@@ -41,3 +39,5 @@ category1 2
 ...
 ```
 4. Then you can use the functions of ```pre_procesing_train()``` for the text and ```pre_procesing_cat()``` for the categories.
+
+You can find examples in the [examples](https://github.com/wasantac/AICharts/tree/main/examples) folder of this repository. 

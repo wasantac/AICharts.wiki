@@ -18,7 +18,7 @@ To run an experiment first you need to prepare your data set by using the [AICha
 * Influence Map
 * Treemap
 
-## Data Formatting
+### Data Formatting
 If you wish you could use your own formatting but it has follow these rules:
 1. For the text you first need it to have it tokenized with any natural language processor.
 2. Then you need to give each of the paragraphs this format:

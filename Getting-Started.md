@@ -16,7 +16,7 @@ git clone https://github.com/wasantac/AICharts.git
 To run an experiment first you need to prepare your data set by using the [AICharts_dataset.py](https://github.com/wasantac/AICharts/blob/main/chartslib/) file. After that you will have your data prepared so you can start the training of your data with some of the functions in the the [xNB_Clasification.py](https://github.com/wasantac/AICharts/blob/main/chartslib/xNB_Clasification.py) file. After that you can visualize your information with any of the three type of charts:
 * Word Graph
 * Influence Map
-* Treemap
+* Tree-map
 
 ### Data Formatting
 If you wish you could use your own formatting but it has follow these rules:

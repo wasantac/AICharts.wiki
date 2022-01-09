@@ -14,4 +14,5 @@ To run an experiment first you need to train your data with some of the function
 * Word Graph
 * Influence Map
 * Treemap
+
 You can find examples in the [examples](https://github.com/wasantac/AICharts/tree/main/examples) folder of this repository. 

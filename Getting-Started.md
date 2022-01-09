@@ -40,8 +40,4 @@ category2 1
 category1 2
 ...
 ```
-4. Then you can use the functions of ```python
-pre_procesing_train()
-``` for the text and ```python 
-pre_procesing_cat()`
-`` for the categories.
+4. Then you can use the functions of ```pre_procesing_train()``` for the text and ```pre_procesing_cat()``` for the categories.

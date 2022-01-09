@@ -1,5 +1,7 @@
 ## Getting stared with AICharts
 **IT IS VERY IMPORTANT TO INSTALL THE NECESSARY LIBRARIES THAT ARE ON THE [README](https://github.com/wasantac/AICharts#readme) FILE, ALSO TO INSTALL LATEX AND INSTALL PACKAGES OF THE NLTK LIBRARY.**
+***
+
 ### Running AICharts
 To run the library you need to follow these steps:
 1. Clone the AICHarts repository:
@@ -16,3 +18,5 @@ To run an experiment first you need to prepare your data set by using the [AICha
 * Treemap
 
 You can find examples in the [examples](https://github.com/wasantac/AICharts/tree/main/examples) folder of this repository. 
+
+***

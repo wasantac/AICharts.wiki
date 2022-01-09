@@ -26,10 +26,17 @@ If you wish you could use your own formatting but it has follow these rules:
 2. Then you need to give each of the paragraphs this format:
 ***
 ```
-.I NUMBER1
+.I 1
 .W
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-.I NUMBER2
+.I 2
 .W
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+```
+3. Then you need to create a file with the document id with the category relationship like:
+```
+category1 1
+category2 1
+category1 2
+...
 ```

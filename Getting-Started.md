@@ -1,4 +1,5 @@
 ## Getting stared with AICharts
+**IT IS VERY IMPORTANT TO INSTALL THE NECESSARY LIBRARIES THAT ARE ON THE [README](https://github.com/wasantac/AICharts#readme) FILE, ALSO TO INSTALL LATEX AND INSTALL PACKAGES OF THE NLTK LIBRARY.**
 ### Running AICharts
 To run the library you need to follow these steps:
 1. Clone the AICHarts repository:

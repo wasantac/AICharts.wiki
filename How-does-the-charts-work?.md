@@ -35,6 +35,7 @@ The influence map is the main text but has a font size and style to determine wh
 
 ### Word Graph
 IMAGE
+
 The word graph is a chart that connects the words of a text with the adjacency of the words in order and also gives a node size depending on it'w weight. To create a word graph it is important to use the ```set_weights()``` function and a text list that can be done with the output of the ```set_weights()``` and a ```string.split()```. After this you can generate the word graph and it has the following arguments:
 * xAAD: receives a xAAD element
 * text_list: receives a text list of the xAAD element

@@ -32,6 +32,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 ```
 .I NUMBER2
 .W
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
-```
-***
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. ```

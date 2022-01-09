@@ -32,6 +32,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 .I 2
 .W
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+...
 ```
 3. Then you need to create a file with the document id with the category relationship like:
 ```

@@ -29,7 +29,7 @@ If you wish you could use your own formatting but it has follow these rules:
 .I NUMBER1
 .W
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-```
 .I NUMBER2
 .W
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. ```
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+```
